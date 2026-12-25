@@ -102,6 +102,4 @@ Hao Dong、Ismail Nejjar、Han Sun、Eleni Chatzi、Olga Fink
 
 ---
 
-数字来自论文或标明的公开清单，未在本地重训。这里给出有出处的对照，不宣称是实时最高分。
-
 [仓库 PDF](paper.pdf) 按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 保留原文，未做修改。[来源与署名](https://arxiv.org/abs/2310.19795)。

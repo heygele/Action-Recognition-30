@@ -109,6 +109,4 @@ Yi Wang、Kunchang Li、Xinhao Li、Jiashuo Yu、Yinan He、Chenting Wang、Guo 
 
 ---
 
-数字来自论文或标明的公开清单，未在本地重训。这里给出有出处的对照，不宣称是实时最高分。
-
 [仓库 PDF](paper.pdf) 按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 保留原文，未做修改。[来源与署名](https://arxiv.org/abs/2403.15377)。

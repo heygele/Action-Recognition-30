@@ -103,6 +103,4 @@ Ning Wang、Tieyue Wu、Naeha Sharif、Farid Boussaid、Guangming Zhu、Lin Mei�
 
 ---
 
-数字来自论文或标明的公开清单，未在本地重训。这里给出有出处的对照，不宣称是实时最高分。
-
 本地副本位置为 `paper.pdf`，公开版请点页首 PDF。需要离线阅读时可用[首页的下载脚本](../../README.md#离线阅读)。
