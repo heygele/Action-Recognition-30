@@ -59,15 +59,4 @@ Action-Recognition-30/
 └── LICENSE                   原创内容的 MIT 许可
 ```
 
-## 离线阅读
-
-仓库名沿用首批 30 篇的名称。01 至 30 是原编号，31 至 40 为新增论文。公开仓库附 12 份有明确再分发许可的原文，其余 28 份保留原文链接。在仓库根目录用 Python 3.9 或更新版本执行下列命令，无需额外依赖。
-
-```bash
-python download_pdfs.py
-python download_pdfs.py --check
-```
-
-单篇可用 `python download_pdfs.py --id 37`。脚本仅补齐缺少的文件，用 SHA-256 核对版本，遇到差异会提示并保留原文件。
-
 原创笔记、索引和脚本使用 [MIT 许可](LICENSE)。第三方论文和代码保留各自权利。随库 PDF 未做修改，作者、原始链接和许可见对应笔记与[清单](papers.csv)。
