@@ -104,5 +104,3 @@ Feng Yang、Jie Zhao、Fulin Luo、Anyong Qin、Tiecheng Song、Yue Zhao、Chenq
 **第二点**　邻近窗口未必能处理特别长的停顿。[表 5](https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_MPL_Match-guided_Prototype_Learning_for_Few-shot_Action_Recognition_CVPR_2026_paper.pdf#page=7) 比较窗口大小，但没有单独按速度差分组。暂未核实后续工作在相同条件下解决了这个问题。
 
 ---
-
-本地副本位置为 `paper.pdf`，公开版请点页首 PDF。需要离线阅读时可用[首页的下载脚本](../../README.md#离线阅读)。

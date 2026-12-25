@@ -101,5 +101,3 @@ Fadime Sener、Dibyadip Chatterjee、Daniel Shelepov、Kun He、Dipika Singhania
 **第二点**　玩具装配与真实生产线存在环境和物件差异。[OpenMarcie（CVPR 2026）](https://openaccess.thecvf.com/content/CVPR2026/papers/Bello_OpenMarcie_Dataset_for_Multimodal_Action_Recognition_in_Industrial_Environments_CVPR_2026_paper.pdf) 进一步覆盖自行车和 3D 打印机装配。两者标注和指标不同，后者提供场景补充。
 
 ---
-
-本地副本位置为 `paper.pdf`，公开版请点页首 PDF。需要离线阅读时可用[首页的下载脚本](../../README.md#离线阅读)。

@@ -97,5 +97,3 @@ Xiaohu Huang、Hao Zhou、Kun Yao、Kai Han
 **第二点**　类别名和文字模板会影响候选相似度。新类分数低，可能是视频特征、文本表示或两者对齐的问题。[SkeletonContext](../28-SkeletonContext/README.md) 在骨架输入下研究怎样用更丰富的描述，不过不能拿它的 NTU 分数来替代视频对照。
 
 ---
-
-本地副本位置为 `paper.pdf`，公开版请点页首 PDF。需要离线阅读时可用[首页的下载脚本](../../README.md#离线阅读)。

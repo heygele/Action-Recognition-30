@@ -102,5 +102,3 @@ Ning Wang、Tieyue Wu、Naeha Sharif、Farid Boussaid、Guangming Zhu、Lin Mei�
 **第二点**　不同未见类集合的难度差异很大。表 3 增加随机划分评估，减少只看固定划分的风险。这项工作较新，当前核验范围内没有确认更晚、同协议且解决上述问题的论文。
 
 ---
-
-本地副本位置为 `paper.pdf`，公开版请点页首 PDF。需要离线阅读时可用[首页的下载脚本](../../README.md#离线阅读)。

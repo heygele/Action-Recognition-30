@@ -112,5 +112,3 @@ Lei Shi、Yifan Zhang、Jian Cheng、Hanqing Lu
 **第二点**　关节和骨向量来自同一批坐标。如果手腕定位错了，两路可能同时受影响。[PoseC3D](../16-PoseC3D/README.md) 换用空间热图，专门用扰动实验考察姿态误差。
 
 ---
-
-本地副本位置为 `paper.pdf`，公开版请点页首 PDF。需要离线阅读时可用[首页的下载脚本](../../README.md#离线阅读)。

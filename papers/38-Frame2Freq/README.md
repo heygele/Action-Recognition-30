@@ -104,5 +104,3 @@ Thinesh Thiyakesan Ponbagavathi、Constantin Seibold、Alina Roitberg
 **第二点**　SSv2 的平均准确率会把容易和困难的类别放在一起。[ProtoGCN](../18-ProtoGCN/README.md) 在骨架上从相似动作关系入手，可借鉴其对局部差异的分析思路。尚未核实更晚工作在相同配置下解决了方向混淆。
 
 ---
-
-本地副本位置为 `paper.pdf`，公开版请点页首 PDF。需要离线阅读时可用[首页的下载脚本](../../README.md#离线阅读)。

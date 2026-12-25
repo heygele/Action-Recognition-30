@@ -105,5 +105,3 @@ Xiang Wang、Shiwei Zhang、Jun Cen、Changxin Gao、Yingya Zhang、Deli Zhao、
 **第二点**　多条示范可能在不同时间到达关键姿态。[TEAM](../25-TEAM/README.md) 从时间对齐角度处理这个问题。能否同时受益于语义和时间匹配，这几张表还没有给出受控结论。
 
 ---
-
-本地副本位置为 `paper.pdf`，公开版请点页首 PDF。需要离线阅读时可用[首页的下载脚本](../../README.md#离线阅读)。

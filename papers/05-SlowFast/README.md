@@ -100,5 +100,3 @@ Christoph Feichtenhofer、Haoqi Fan、Jitendra Malik、Kaiming He
 **第二点**　两路仍需算多层三维卷积。[TimeSformer](../07-TimeSformer/README.md) 提供分解注意力的另一种设计，它改变了信息交流范围，端到端速度还要在相同硬件下测量。
 
 ---
-
-本地副本位置为 `paper.pdf`，公开版请点页首 PDF。需要离线阅读时可用[首页的下载脚本](../../README.md#离线阅读)。

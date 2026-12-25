@@ -100,5 +100,3 @@ Shuaicheng Li、Qianggang Cao、Lingbo Liu、Kunlin Yang、Shinan Liu、Jun Hou�
 **第二点**　球场边界和队员位置可能提供捷径。后来的 [Bi-Causal（CVPR 2024）](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_Bi-Causal_Group_Activity_Recognition_via_Bidirectional_Causality_CVPR_2024_paper.pdf) 讨论群体任务中的偏差。仅靠一个完整测试集的高分，无法确认模型主要依据传球配合。
 
 ---
-
-本地副本位置为 `paper.pdf`，公开版请点页首 PDF。需要离线阅读时可用[首页的下载脚本](../../README.md#离线阅读)。

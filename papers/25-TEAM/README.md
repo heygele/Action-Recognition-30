@@ -102,5 +102,3 @@ SuBeen Lee、WonJun Moon、Hyun Seok Seong、Jae-Pil Heo
 **第二点**　去掉各类共有成分可能影响细微动作的辨别。[MPL（CVPR 2026）](https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_MPL_Match-guided_Prototype_Learning_for_Few-shot_Action_Recognition_CVPR_2026_paper.pdf) 从匹配质量改进原型构造，是后续可对照的路线。不同主干和抽样结果要分组记录。
 
 ---
-
-本地副本位置为 `paper.pdf`，公开版请点页首 PDF。需要离线阅读时可用[首页的下载脚本](../../README.md#离线阅读)。

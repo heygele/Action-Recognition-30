@@ -123,5 +123,3 @@ Chenting Wang、Yuhan Zhu、Yicheng Xu、Jiange Yang、Ziang Yan、Yali Wang、Y
 **第二点**　对整段视频分类正确，可能只凭道具就够了。[Frame2Freq](../38-Frame2Freq/README.md) 给出了针对不同时间频段的干预实验，能补充另一种观察角度。两篇同年发表，没有证据表明后者直接改进前者。
 
 ---
-
-本地副本位置为 `paper.pdf`，公开版请点页首 PDF。需要离线阅读时可用[首页的下载脚本](../../README.md#离线阅读)。

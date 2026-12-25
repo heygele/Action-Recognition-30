@@ -105,5 +105,3 @@ Evangelos Kazakos、Arsha Nagrani、Andrew Zisserman、Dima Damen
 **第二点**　切片已经给出了动作发生时间。若长视频中两个动作重叠，同一声音归属于谁并不明确。[Assembly101](../29-Assembly101/README.md) 展示了多视角操作中的短动作划分，尚不能据此认定声音归属得到解决。
 
 ---
-
-本地副本位置为 `paper.pdf`，公开版请点页首 PDF。需要离线阅读时可用[首页的下载脚本](../../README.md#离线阅读)。

@@ -115,5 +115,3 @@ Sijie Yan、Yuanjun Xiong、Dahua Lin
 **第二点**　先做空间再做时间卷积，异帧的不同关节往往要经过中间节点。[MS-G3D](../14-MS-G3D/README.md) 让窗口内的跨时空节点直接交流。另一个问题是骨架里看不到手握的东西，[PoseC3D](../16-PoseC3D/README.md) 还试了 RGB 与姿态融合。
 
 ---
-
-本地副本位置为 `paper.pdf`，公开版请点页首 PDF。需要离线阅读时可用[首页的下载脚本](../../README.md#离线阅读)。

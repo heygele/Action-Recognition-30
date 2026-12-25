@@ -103,5 +103,3 @@ Zhen Xing、Qi Dai、Han Hu、Jingjing Chen、Zuxuan Wu、Yu-Gang Jiang
 **第二点**　标注少依然覆盖目标类别。[CLIP-FSAR](../35-CLIP-FSAR/README.md) 改用训练类和测试类分开的设置，回答换成新动作还能不能学会。两篇的低标注设定不同。
 
 ---
-
-本地副本位置为 `paper.pdf`，公开版请点页首 PDF。需要离线阅读时可用[首页的下载脚本](../../README.md#离线阅读)。
