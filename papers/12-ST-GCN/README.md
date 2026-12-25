@@ -12,7 +12,7 @@ Sijie Yan、Yuanjun Xiong、Dahua Lin
 
 [正式发表记录](https://aaai.org/papers/12328-spatial-temporal-graph-convolutional-networks-for-skeleton-based-action-recognition/) / [论文 PDF](https://arxiv.org/pdf/1801.07455) / [作者代码](https://github.com/yysijie/st-gcn)
 
-| [研究任务](../../01-研究任务/README.md) | [输入模态](../../02-输入模态/README.md) | [学习范式](../../03-学习范式/README.md) | [技术路线](../../04-技术路线/README.md) | [应用场景](../../05-应用场景/README.md) |
+| [研究任务](../../01-五维分类/01-研究任务/README.md) | [输入模态](../../01-五维分类/02-输入模态/README.md) | [学习范式](../../01-五维分类/03-学习范式/README.md) | [技术路线](../../01-五维分类/04-技术路线/README.md) | [应用场景](../../01-五维分类/05-应用场景/README.md) |
 | --- | --- | --- | --- | --- |
 | 单标签识别 | 骨架 | 监督学习 | GCN | 室内人体动作、通用视频 |
 

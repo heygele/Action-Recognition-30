@@ -8,6 +8,9 @@
 !/papers/23-SimMMDG/paper.pdf
 !/papers/24-TRX/paper.pdf
 !/papers/26-ViFi-CLIP/paper.pdf
+!/papers/32-VideoMamba/paper.pdf
+!/papers/33-SkateFormer/paper.pdf
+!/papers/37-EAST/paper.pdf
 __pycache__/
 *.pyc
 .DS_Store

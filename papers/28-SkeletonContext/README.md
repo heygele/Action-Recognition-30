@@ -12,7 +12,7 @@ Ning Wang、Tieyue Wu、Naeha Sharif、Farid Boussaid、Guangming Zhu、Lin Mei�
 
 [正式发表记录](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SkeletonContext_Skeleton-side_Context_Prompt_Learning_for_Zero-Shot_Skeleton-based_Action_Recognition_CVPR_2026_paper.html) / [论文 PDF](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_SkeletonContext_Skeleton-side_Context_Prompt_Learning_for_Zero-Shot_Skeleton-based_Action_Recognition_CVPR_2026_paper.pdf) / [作者代码](https://github.com/NingWang2049/skeletoncontext)
 
-| [研究任务](../../01-研究任务/README.md) | [输入模态](../../02-输入模态/README.md) | [学习范式](../../03-学习范式/README.md) | [技术路线](../../04-技术路线/README.md) | [应用场景](../../05-应用场景/README.md) |
+| [研究任务](../../01-五维分类/01-研究任务/README.md) | [输入模态](../../01-五维分类/02-输入模态/README.md) | [学习范式](../../01-五维分类/03-学习范式/README.md) | [技术路线](../../01-五维分类/04-技术路线/README.md) | [应用场景](../../01-五维分类/05-应用场景/README.md) |
 | --- | --- | --- | --- | --- |
 | 开放词汇识别、单标签识别 | 骨架、文本、多模态 | 零样本学习、广义零样本学习 | GCN、视觉语言模型、提示学习 | 室内人体动作 |
 

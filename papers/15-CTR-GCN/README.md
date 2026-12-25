@@ -12,7 +12,7 @@ Yuxin Chen、Ziqi Zhang、Chunfeng Yuan、Bing Li、Ying Deng、Weiming Hu
 
 [正式发表记录](https://openaccess.thecvf.com/content/ICCV2021/html/Chen_Channel-Wise_Topology_Refinement_Graph_Convolution_for_Skeleton-Based_Action_Recognition_ICCV_2021_paper.html) / [论文 PDF](https://arxiv.org/pdf/2107.12213) / [作者代码](https://github.com/Uason-Chen/CTR-GCN) / [仓库副本](paper.pdf)
 
-| [研究任务](../../01-研究任务/README.md) | [输入模态](../../02-输入模态/README.md) | [学习范式](../../03-学习范式/README.md) | [技术路线](../../04-技术路线/README.md) | [应用场景](../../05-应用场景/README.md) |
+| [研究任务](../../01-五维分类/01-研究任务/README.md) | [输入模态](../../01-五维分类/02-输入模态/README.md) | [学习范式](../../01-五维分类/03-学习范式/README.md) | [技术路线](../../01-五维分类/04-技术路线/README.md) | [应用场景](../../01-五维分类/05-应用场景/README.md) |
 | --- | --- | --- | --- | --- |
 | 单标签识别 | 骨架 | 监督学习 | GCN、双流与多流 | 室内人体动作 |
 

@@ -12,7 +12,7 @@ Ji Lin、Chuang Gan、Song Han
 
 [正式发表记录](https://openaccess.thecvf.com/content_ICCV_2019/html/Lin_TSM_Temporal_Shift_Module_for_Efficient_Video_Understanding_ICCV_2019_paper.html) / [论文 PDF](https://arxiv.org/pdf/1811.08383) / [作者代码](https://github.com/mit-han-lab/temporal-shift-module)
 
-| [研究任务](../../01-研究任务/README.md) | [输入模态](../../02-输入模态/README.md) | [学习范式](../../03-学习范式/README.md) | [技术路线](../../04-技术路线/README.md) | [应用场景](../../05-应用场景/README.md) |
+| [研究任务](../../01-五维分类/01-研究任务/README.md) | [输入模态](../../01-五维分类/02-输入模态/README.md) | [学习范式](../../01-五维分类/03-学习范式/README.md) | [技术路线](../../01-五维分类/04-技术路线/README.md) | [应用场景](../../01-五维分类/05-应用场景/README.md) |
 | --- | --- | --- | --- | --- |
 | 单标签识别、细粒度识别、在线识别 | RGB | 监督学习 | 2D CNN、时序关系建模 | 人手与物体、通用视频 |
 

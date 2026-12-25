@@ -12,7 +12,7 @@ Shuaicheng Li、Qianggang Cao、Lingbo Liu、Kunlin Yang、Shinan Liu、Jun Hou�
 
 [正式发表记录](https://openaccess.thecvf.com/content/ICCV2021/html/Li_GroupFormer_Group_Activity_Recognition_With_Clustered_Spatial-Temporal_Transformer_ICCV_2021_paper.html) / [论文 PDF](https://arxiv.org/pdf/2108.12630) / [作者代码](https://github.com/xueyee/GroupFormer)
 
-| [研究任务](../../01-研究任务/README.md) | [输入模态](../../02-输入模态/README.md) | [学习范式](../../03-学习范式/README.md) | [技术路线](../../04-技术路线/README.md) | [应用场景](../../05-应用场景/README.md) |
+| [研究任务](../../01-五维分类/01-研究任务/README.md) | [输入模态](../../01-五维分类/02-输入模态/README.md) | [学习范式](../../01-五维分类/03-学习范式/README.md) | [技术路线](../../01-五维分类/04-技术路线/README.md) | [应用场景](../../01-五维分类/05-应用场景/README.md) |
 | --- | --- | --- | --- | --- |
 | 群体动作识别、个体动作识别 | RGB、光流、骨架、多模态 | 监督学习 | Transformer、时序关系建模 | 体育运动、群体互动 |
 

@@ -12,7 +12,7 @@ Fadime Sener、Dibyadip Chatterjee、Daniel Shelepov、Kun He、Dipika Singhania
 
 [正式发表记录](https://openaccess.thecvf.com/content/CVPR2022/html/Sener_Assembly101_A_Large-Scale_Multi-View_Video_Dataset_for_Understanding_Procedural_Activities_CVPR_2022_paper.html) / [论文 PDF](https://assembly-101.github.io/assets/Assembly101.pdf) / [作者代码](https://github.com/assembly-101/assembly101-action-recognition)
 
-| [研究任务](../../01-研究任务/README.md) | [输入模态](../../02-输入模态/README.md) | [学习范式](../../03-学习范式/README.md) | [技术路线](../../04-技术路线/README.md) | [应用场景](../../05-应用场景/README.md) |
+| [研究任务](../../01-五维分类/01-研究任务/README.md) | [输入模态](../../01-五维分类/02-输入模态/README.md) | [学习范式](../../01-五维分类/03-学习范式/README.md) | [技术路线](../../01-五维分类/04-技术路线/README.md) | [应用场景](../../01-五维分类/05-应用场景/README.md) |
 | --- | --- | --- | --- | --- |
 | 组合动作识别、细粒度识别 | RGB、骨架 | 监督学习 | 2D CNN、GCN、时序关系建模 | 第一视角、装配操作、人手与物体 |
 

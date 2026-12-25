@@ -12,7 +12,7 @@ Toby Perrett、Alessandro Masullo、Tilo Burghardt、Majid Mirmehdi、Dima Damen
 
 [正式发表记录](https://openaccess.thecvf.com/content/CVPR2021/html/Perrett_Temporal-Relational_CrossTransformers_for_Few-Shot_Action_Recognition_CVPR_2021_paper.html) / [论文 PDF](https://arxiv.org/pdf/2101.06184) / [作者代码](https://github.com/tobyperrett/trx) / [仓库副本](paper.pdf)
 
-| [研究任务](../../01-研究任务/README.md) | [输入模态](../../02-输入模态/README.md) | [学习范式](../../03-学习范式/README.md) | [技术路线](../../04-技术路线/README.md) | [应用场景](../../05-应用场景/README.md) |
+| [研究任务](../../01-五维分类/01-研究任务/README.md) | [输入模态](../../01-五维分类/02-输入模态/README.md) | [学习范式](../../01-五维分类/03-学习范式/README.md) | [技术路线](../../01-五维分类/04-技术路线/README.md) | [应用场景](../../01-五维分类/05-应用场景/README.md) |
 | --- | --- | --- | --- | --- |
 | 单标签识别、细粒度识别 | RGB | 少样本学习 | 2D CNN、Transformer、原型学习 | 通用视频、人手与物体 |
 

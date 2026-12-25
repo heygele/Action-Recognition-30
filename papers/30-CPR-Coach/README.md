@@ -12,7 +12,7 @@ Shunli Wang、Shuaibing Wang、Dingkang Yang、Mingcheng Li、Haopeng Kuang、Xi
 
 [正式发表记录](https://openaccess.thecvf.com/content/CVPR2024/html/Wang_CPR-Coach_Recognizing_Composite_Error_Actions_based_on_Single-class_Training_CVPR_2024_paper.html) / [论文 PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_CPR-Coach_Recognizing_Composite_Error_Actions_based_on_Single-class_Training_CVPR_2024_paper.pdf) / [作者代码](https://github.com/Shunli-Wang/CPR-Coach/tree/main/code)
 
-| [研究任务](../../01-研究任务/README.md) | [输入模态](../../02-输入模态/README.md) | [学习范式](../../03-学习范式/README.md) | [技术路线](../../04-技术路线/README.md) | [应用场景](../../05-应用场景/README.md) |
+| [研究任务](../../01-五维分类/01-研究任务/README.md) | [输入模态](../../01-五维分类/02-输入模态/README.md) | [学习范式](../../01-五维分类/03-学习范式/README.md) | [技术路线](../../01-五维分类/04-技术路线/README.md) | [应用场景](../../01-五维分类/05-应用场景/README.md) |
 | --- | --- | --- | --- | --- |
 | 多标签识别、细粒度识别、组合动作识别 | RGB、骨架、光流、多模态 | 监督学习、组合泛化 | 特征融合、2D CNN、GCN | 医学技能训练 |
 

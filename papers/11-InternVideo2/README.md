@@ -12,7 +12,7 @@ Yi Wang、Kunchang Li、Xinhao Li、Jiashuo Yu、Yinan He、Chenting Wang、Guo 
 
 [正式发表记录](https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/11491.pdf) / [论文 PDF](https://arxiv.org/pdf/2403.15377) / [作者代码](https://github.com/OpenGVLab/InternVideo/tree/main/InternVideo2) / [仓库副本](paper.pdf)
 
-| [研究任务](../../01-研究任务/README.md) | [输入模态](../../02-输入模态/README.md) | [学习范式](../../03-学习范式/README.md) | [技术路线](../../04-技术路线/README.md) | [应用场景](../../05-应用场景/README.md) |
+| [研究任务](../../01-五维分类/01-研究任务/README.md) | [输入模态](../../01-五维分类/02-输入模态/README.md) | [学习范式](../../01-五维分类/03-学习范式/README.md) | [技术路线](../../01-五维分类/04-技术路线/README.md) | [应用场景](../../01-五维分类/05-应用场景/README.md) |
 | --- | --- | --- | --- | --- |
 | 单标签识别、细粒度识别、开放词汇识别 | RGB、音频、文本、多模态 | 自监督学习、视觉语言预训练、迁移学习 | Transformer、视觉语言模型、掩码建模 | 通用视频、人手与物体、第一视角 |
 

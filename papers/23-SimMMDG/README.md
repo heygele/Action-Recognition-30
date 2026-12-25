@@ -12,7 +12,7 @@ Hao Dong、Ismail Nejjar、Han Sun、Eleni Chatzi、Olga Fink
 
 [正式发表记录](https://proceedings.neurips.cc/paper_files/paper/2023/hash/f88bec15cc4cb56b432ee040bb63f94f-Abstract-Conference.html) / [论文 PDF](https://arxiv.org/pdf/2310.19795) / [作者代码](https://github.com/donghao51/SimMMDG) / [仓库副本](paper.pdf)
 
-| [研究任务](../../01-研究任务/README.md) | [输入模态](../../02-输入模态/README.md) | [学习范式](../../03-学习范式/README.md) | [技术路线](../../04-技术路线/README.md) | [应用场景](../../05-应用场景/README.md) |
+| [研究任务](../../01-五维分类/01-研究任务/README.md) | [输入模态](../../01-五维分类/02-输入模态/README.md) | [学习范式](../../01-五维分类/03-学习范式/README.md) | [技术路线](../../01-五维分类/04-技术路线/README.md) | [应用场景](../../01-五维分类/05-应用场景/README.md) |
 | --- | --- | --- | --- | --- |
 | 单标签识别、跨域识别 | RGB、音频、光流、多模态 | 监督学习、域泛化 | 双流与多流、对比学习 | 第一视角、厨房操作、跨环境 |
 

@@ -12,7 +12,7 @@ Joao Carreira、Andrew Zisserman
 
 [正式发表记录](https://openaccess.thecvf.com/content_cvpr_2017/html/Carreira_Quo_Vadis_Action_CVPR_2017_paper.html) / [论文 PDF](https://arxiv.org/pdf/1705.07750) / [作者代码](https://github.com/google-deepmind/kinetics-i3d)
 
-| [研究任务](../../01-研究任务/README.md) | [输入模态](../../02-输入模态/README.md) | [学习范式](../../03-学习范式/README.md) | [技术路线](../../04-技术路线/README.md) | [应用场景](../../05-应用场景/README.md) |
+| [研究任务](../../01-五维分类/01-研究任务/README.md) | [输入模态](../../01-五维分类/02-输入模态/README.md) | [学习范式](../../01-五维分类/03-学习范式/README.md) | [技术路线](../../01-五维分类/04-技术路线/README.md) | [应用场景](../../01-五维分类/05-应用场景/README.md) |
 | --- | --- | --- | --- | --- |
 | 单标签识别 | RGB、光流、多模态 | 监督学习、迁移学习 | 3D CNN、双流与多流 | 通用视频、体育运动 |
 

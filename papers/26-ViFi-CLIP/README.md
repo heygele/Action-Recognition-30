@@ -12,7 +12,7 @@ Hanoona Rasheed、Muhammad Uzair Khattak、Muhammad Maaz、Salman Khan、Fahad S
 
 [正式发表记录](https://openaccess.thecvf.com/content/CVPR2023/html/Rasheed_Fine-Tuned_CLIP_Models_Are_Efficient_Video_Learners_CVPR_2023_paper.html) / [论文 PDF](https://arxiv.org/pdf/2212.03640) / [作者代码](https://github.com/muzairkhattak/ViFi-CLIP) / [仓库副本](paper.pdf)
 
-| [研究任务](../../01-研究任务/README.md) | [输入模态](../../02-输入模态/README.md) | [学习范式](../../03-学习范式/README.md) | [技术路线](../../04-技术路线/README.md) | [应用场景](../../05-应用场景/README.md) |
+| [研究任务](../../01-五维分类/01-研究任务/README.md) | [输入模态](../../01-五维分类/02-输入模态/README.md) | [学习范式](../../01-五维分类/03-学习范式/README.md) | [技术路线](../../01-五维分类/04-技术路线/README.md) | [应用场景](../../01-五维分类/05-应用场景/README.md) |
 | --- | --- | --- | --- | --- |
 | 单标签识别、开放词汇识别 | RGB、文本、多模态 | 监督学习、少样本学习、零样本学习、视觉语言预训练 | 视觉语言模型、Transformer | 通用视频、人手与物体 |
 

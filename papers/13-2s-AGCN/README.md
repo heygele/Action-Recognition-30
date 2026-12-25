@@ -12,7 +12,7 @@ Lei Shi、Yifan Zhang、Jian Cheng、Hanqing Lu
 
 [正式发表记录](https://openaccess.thecvf.com/content_CVPR_2019/html/Shi_Two-Stream_Adaptive_Graph_Convolutional_Networks_for_Skeleton-Based_Action_Recognition_CVPR_2019_paper.html) / [论文 PDF](https://arxiv.org/pdf/1805.07694) / [作者代码](https://github.com/lshiwjx/2s-AGCN)
 
-| [研究任务](../../01-研究任务/README.md) | [输入模态](../../02-输入模态/README.md) | [学习范式](../../03-学习范式/README.md) | [技术路线](../../04-技术路线/README.md) | [应用场景](../../05-应用场景/README.md) |
+| [研究任务](../../01-五维分类/01-研究任务/README.md) | [输入模态](../../01-五维分类/02-输入模态/README.md) | [学习范式](../../01-五维分类/03-学习范式/README.md) | [技术路线](../../01-五维分类/04-技术路线/README.md) | [应用场景](../../01-五维分类/05-应用场景/README.md) |
 | --- | --- | --- | --- | --- |
 | 单标签识别 | 骨架 | 监督学习 | GCN、双流与多流 | 室内人体动作、通用视频 |
 

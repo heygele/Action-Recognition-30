@@ -12,7 +12,7 @@ Alexandros Stergiou、Dima Damen
 
 [正式发表记录](https://openaccess.thecvf.com/content/CVPR2023/html/Stergiou_The_Wisdom_of_Crowds_Temporal_Progressive_Attention_for_Early_Action_CVPR_2023_paper.html) / [论文 PDF](https://arxiv.org/pdf/2204.13340) / [作者代码](https://github.com/alexandrosstergiou/progressive-action-prediction) / [仓库副本](paper.pdf)
 
-| [研究任务](../../01-研究任务/README.md) | [输入模态](../../02-输入模态/README.md) | [学习范式](../../03-学习范式/README.md) | [技术路线](../../04-技术路线/README.md) | [应用场景](../../05-应用场景/README.md) |
+| [研究任务](../../01-五维分类/01-研究任务/README.md) | [输入模态](../../01-五维分类/02-输入模态/README.md) | [学习范式](../../01-五维分类/03-学习范式/README.md) | [技术路线](../../01-五维分类/04-技术路线/README.md) | [应用场景](../../01-五维分类/05-应用场景/README.md) |
 | --- | --- | --- | --- | --- |
 | 早期动作识别 | RGB | 监督学习 | 3D CNN、Transformer、时序关系建模 | 人手与物体、第一视角、室内人体动作 |
 

@@ -12,7 +12,7 @@ Hongda Liu、Yunfan Liu、Min Ren、Hao Wang、Yunlong Wang、Zhenan Sun
 
 [正式发表记录](https://openaccess.thecvf.com/content/CVPR2025/html/Liu_Revealing_Key_Details_to_See_Differences_A_Novel_Prototypical_Perspective_CVPR_2025_paper.html) / [论文 PDF](https://arxiv.org/pdf/2411.18941) / [作者代码](https://github.com/firework8/ProtoGCN)
 
-| [研究任务](../../01-研究任务/README.md) | [输入模态](../../02-输入模态/README.md) | [学习范式](../../03-学习范式/README.md) | [技术路线](../../04-技术路线/README.md) | [应用场景](../../05-应用场景/README.md) |
+| [研究任务](../../01-五维分类/01-研究任务/README.md) | [输入模态](../../01-五维分类/02-输入模态/README.md) | [学习范式](../../01-五维分类/03-学习范式/README.md) | [技术路线](../../01-五维分类/04-技术路线/README.md) | [应用场景](../../01-五维分类/05-应用场景/README.md) |
 | --- | --- | --- | --- | --- |
 | 单标签识别、细粒度识别 | 骨架 | 监督学习 | GCN、原型学习、双流与多流 | 室内人体动作、体育运动、通用视频 |
 
