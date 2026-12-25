@@ -1,0 +1,15 @@
+*.pdf
+!/papers/08-Video-Swin/paper.pdf
+!/papers/09-VideoMAE/paper.pdf
+!/papers/10-VideoMAE-V2/paper.pdf
+!/papers/11-InternVideo2/paper.pdf
+!/papers/15-CTR-GCN/paper.pdf
+!/papers/20-TemPr/paper.pdf
+!/papers/23-SimMMDG/paper.pdf
+!/papers/24-TRX/paper.pdf
+!/papers/26-ViFi-CLIP/paper.pdf
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.env
