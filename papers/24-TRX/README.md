@@ -101,10 +101,6 @@ Toby Perrett、Alessandro Masullo、Tilo Burghardt、Majid Mirmehdi、Dima Damen
 
 **第二点**　如果所有示范都在同一场地，注意力也可能对上地板而非脚步。后来的 [MPL（CVPR 2026）](https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_MPL_Match-guided_Prototype_Learning_for_Few-shot_Action_Recognition_CVPR_2026_paper.pdf) 研究匹配引导的原型构建，仍需另用背景对照检查模型看了什么。
 
-## 12. 如果自己检查一次
-
-> 待验证的思路　保持查询和类别不变，轮流移走五条示范中的一条，记录正确类别的距离变化。若某一条影响特别大，先检查其动作阶段是否最匹配，再看背景是否也相似。
-
 ---
 
 数字来自论文或标明的公开清单，未在本地重训。这里给出有出处的对照，不宣称是实时最高分。

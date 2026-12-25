@@ -107,10 +107,6 @@ Yi Wang、Kunchang Li、Xinhao Li、Jiashuo Yu、Yinan He、Chenting Wang、Guo 
 
 **第二点**　完整视频分类可以同时看到动作起点和终点，不能直接回答只有开头时是否可靠。[TemPr](../20-TemPr/README.md) 给出了固定观察比例的另一个问题。后来的 [InternVideo-Next](https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_InternVideo-Next_Towards_World-Understanding_Video_Models_CVPR_2026_paper.pdf) 另报冻结模型的探测结果。
 
-## 12. 如果自己检查一次
-
-> 待验证的思路　先在同一份冻结特征上分别训练线性头和注意力头，再考虑微调整网。若仅更换读出头就有变化，报告结果时要怎样描述主干的能力？
-
 ---
 
 数字来自论文或标明的公开清单，未在本地重训。这里给出有出处的对照，不宣称是实时最高分。

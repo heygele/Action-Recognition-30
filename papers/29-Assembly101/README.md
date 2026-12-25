@@ -100,10 +100,6 @@ Fadime Sener、Dibyadip Chatterjee、Daniel Shelepov、Kun He、Dipika Singhania
 
 **第二点**　玩具装配与真实生产线存在环境和物件差异。[OpenMarcie（CVPR 2026）](https://openaccess.thecvf.com/content/CVPR2026/papers/Bello_OpenMarcie_Dataset_for_Multimodal_Action_Recognition_in_Industrial_Environments_CVPR_2026_paper.pdf) 进一步覆盖自行车和 3D 打印机装配。两者标注和指标不同，后者提供场景补充。
 
-## 12. 如果自己检查一次
-
-> 待验证的思路　对同一个动作区间配对固定和头戴画面，统计两边分别改对的动词与物体。再按是否见过玩具分组，检查视角优势来自识别动作还是看清零件。
-
 ---
 
 数字来自论文或标明的公开清单，未在本地重训。这里给出有出处的对照，不宣称是实时最高分。

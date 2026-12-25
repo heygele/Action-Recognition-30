@@ -99,10 +99,6 @@ Shuaicheng Li、Qianggang Cao、Lingbo Liu、Kunlin Yang、Shinan Liu、Jun Hou�
 
 **第二点**　球场边界和队员位置可能提供捷径。后来的 [Bi-Causal（CVPR 2024）](https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_Bi-Causal_Group_Activity_Recognition_via_Bidirectional_Causality_CVPR_2024_paper.pdf) 讨论群体任务中的偏差。仅靠一个完整测试集的高分，无法确认模型主要依据传球配合。
 
-## 12. 如果自己检查一次
-
-> 待验证的思路　先左右翻转同一段视频，并同步互换左右队标签。保持人框和画面对齐，再比较预测是否也切换到另一侧。标签没改对会制造假错误。
-
 ---
 
 数字来自论文或标明的公开清单，未在本地重训。这里给出有出处的对照，不宣称是实时最高分。

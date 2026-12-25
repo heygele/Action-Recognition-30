@@ -101,10 +101,6 @@ SuBeen Lee、WonJun Moon、Hyun Seok Seong、Jae-Pil Heo
 
 **第二点**　去掉各类共有成分可能影响细微动作的辨别。[MPL（CVPR 2026）](https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_MPL_Match-guided_Prototype_Learning_for_Few-shot_Action_Recognition_CVPR_2026_paper.pdf) 从匹配质量改进原型构造，是后续可对照的路线。不同主干和抽样结果要分组记录。
 
-## 12. 如果自己检查一次
-
-> 待验证的思路　把同一动作的准备段复制一遍，主体过程保持原样，检查模式注意力和最终分类变化。再把主体过程倒放，区分模型对时长和方向各有多敏感。
-
 ---
 
 数字来自论文或标明的公开清单，未在本地重训。这里给出有出处的对照，不宣称是实时最高分。

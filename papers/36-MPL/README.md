@@ -103,10 +103,6 @@ Feng Yang、Jie Zhao、Fulin Luo、Anyong Qin、Tiecheng Song、Yue Zhao、Chenq
 
 **第二点**　邻近窗口未必能处理特别长的停顿。[表 5](https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_MPL_Match-guided_Prototype_Learning_for_Few-shot_Action_Recognition_CVPR_2026_paper.pdf#page=7) 比较窗口大小，但没有单独按速度差分组。暂未核实后续工作在相同条件下解决了这个问题。
 
-## 12. 如果自己检查一次
-
-> 待验证的思路　把同一批示范中的停顿延长，保持查询不动。比较平均聚合与 CSA 的掉分幅度，同时查看匹配峰值是否还落在手接触门把手的位置。
-
 ---
 
 数字来自论文或标明的公开清单，未在本地重训。这里给出有出处的对照，不宣称是实时最高分。
