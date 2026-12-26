@@ -113,7 +113,7 @@ flowchart TD
 
 ## 论文总表
 
-收录来自 CVPR、ICCV、ECCV、AAAI、ICML、NeurIPS 和 ICLR 的正式论文。PDF 有些是作者公开版本，发表记录另列。数字按笔记标出的版本、表格和设置引用。
+收录来自 CVPR、ICCV、ECCV、AAAI、ICML、NeurIPS 和 ICLR 的正式论文。
 
 ### 视频里的运动和时间
 
@@ -187,7 +187,3 @@ flowchart LR
   D --> E["对读后续论文"]
   E --> F["写下待验证的问题"]
 ```
-
-## 离线阅读
-
-原 30 篇对应[总清单](../papers.csv)的 01 至 30 号。原文和笔记统一放在上一级的 [papers](../papers/)，[下载及许可说明](../README.md#离线阅读)见仓库首页。
