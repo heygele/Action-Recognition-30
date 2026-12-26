@@ -12,7 +12,7 @@
 
 | 论文 | 会议 | 读它时想想 | 资源 |
 | --- | --- | --- | --- |
-| [01 C3D](../../papers/01-C3D/README.md) | ICCV 2015 | 连续看 16 帧，能学到单张照片里没有的东西吗？ | [发表页](https://openaccess.thecvf.com/content_iccv_2015/html/Tran_Learning_Spatiotemporal_Features_ICCV_2015_paper.html) / [PDF](https://arxiv.org/pdf/1412.0767) / [代码](https://github.com/facebookarchive/C3D) |
+| [01 C3D](../../papers/01-C3D/README.md) | ICCV 2015 | C3D 将卷积扩展到时间维度，通过连续多帧学习局部时空特征，并验证了这些特征在其他视频数据集上的迁移能力 | [发表页](https://openaccess.thecvf.com/content_iccv_2015/html/Tran_Learning_Spatiotemporal_Features_ICCV_2015_paper.html) / [PDF](https://arxiv.org/pdf/1412.0767) / [代码](https://github.com/facebookarchive/C3D) |
 | [02 TSN](../../papers/02-TSN/README.md) | ECCV 2016 | 一段长视频只抽三小段，怎样训练才不浪费标签？ | [发表页](https://mlanthology.org/eccv/2016/wang2016eccv-temporal/) / [PDF](https://arxiv.org/pdf/1608.00859) / [代码](https://github.com/yjxiong/temporal-segment-networks) |
 | [03 I3D](../../papers/03-I3D/README.md) | CVPR 2017 | 能把训练好的图像卷积核直接用到视频上吗？ | [发表页](https://openaccess.thecvf.com/content_cvpr_2017/html/Carreira_Quo_Vadis_Action_CVPR_2017_paper.html) / [PDF](https://arxiv.org/pdf/1705.07750) / [代码](https://github.com/google-deepmind/kinetics-i3d) |
 | [04 TRN](../../papers/04-TRN/README.md) | ECCV 2018 | 同样几张图，倒过来播放为什么就换了动作？ | [发表页](https://openaccess.thecvf.com/content_ECCV_2018/html/Bolei_Zhou_Temporal_Relational_Reasoning_ECCV_2018_paper.html) / [PDF](https://arxiv.org/pdf/1711.08496) / [代码](https://github.com/zhoubolei/TRN-pytorch) |
